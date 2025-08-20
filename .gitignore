@@ -4,6 +4,7 @@ __pycache__/
 *$py.class
 
 .personal.md
+.personal.md/
 
 # C extensions
 *.so
@@ -137,7 +138,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
 env/
@@ -207,3 +207,5 @@ cython_debug/
 marimo/_static/
 marimo/_lsp/
 __marimo__/
+config.bat
+node_modules
